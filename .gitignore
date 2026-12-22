@@ -13,6 +13,8 @@ artifacts/
 *.suo
 *.rsuser
 *.sln.docstates
+*.csproj
+*.slnx
 
 # Test results & Coverage
 [Tt]est[Rr]esult*/
