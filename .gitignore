@@ -1,17 +1,32 @@
-# Пароли и локальные файлы
-.env                  # Файлы окружения с ключами и паролями
-*.local               # все файлы .local
-!example.env.local    # Исключения для файлов
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
 
-#Зависимости и сборки 
-node_modules/                    
-*.log                 
-logs/**/*.txt         
+# IDE & User-specific files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.rsuser
+*.sln.docstates
 
-# Кэш и временные файлы 
-.cache/
-*.tmp
-*.bak
+# Test results & Coverage
+[Tt]est[Rr]esult*/
+TestResult.xml
+nunit-*.xml
+*.VisualState.xml
+coverage*.xml
+*.coverage
+*.coveragexml
 
-# Системные файлы и IDE
-.vscode/    
+# Secrets & Environment files
+.env
+appsettings.Development.json
+
+# OS files
+.DS_Store
+Thumbs.db
